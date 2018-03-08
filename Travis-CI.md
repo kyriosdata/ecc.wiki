@@ -12,7 +12,7 @@ Para repositórios privados se usa: [Travis-CI org](https://travis-ci.com/auth)
 ## Permissão de uso
 Para permitir que o Travis-CI possa verificar continuamente o estado do repositório e realizar as builds automaticamente, deve-se primeiro entrar em um dos domínios citados acima, de acordo com o tipo do repositório, e permitir o uso de Travis-CI no repositório escolhido.
 
-# Configurando as ações de Travis-CI
+## Configurando as ações de Travis-CI
 Cada novo commit no repositório escolhido é verificado pelo sistema de Travis-CI. Nessa verificação, o sistema busca o arquivo .travis.yml na página principal do projeto.
 
 O arquivo .travis.yml contém os comandos que indicarão ao sistema o que fazer, isto é, que arquivos fonte compilar, como compilar, em que plataforma (SO, configurações, cache, etc.), a linguagem do projeto e etc.
