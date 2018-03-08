@@ -8,8 +8,8 @@ Para repositórios públicos se usa: [Travis-CI org](https://travis-ci.org/auth)
 
 Para repositórios privados se usa: [Travis-CI org](https://travis-ci.com/auth)
 
-#Primeiros Passos
-##Permissão de uso
+# Primeiros Passos
+## Permissão de uso
 Para permitir que o Travis-CI possa verificar continuamente o estado do repositório e realizar as builds automaticamente, deve-se primeiro entrar em um dos domínios citados acima, de acordo com o tipo do repositório, e permitir o uso de Travis-CI no repositório escolhido.
 
 # Configurando as ações de Travis-CI
