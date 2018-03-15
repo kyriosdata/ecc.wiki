@@ -30,3 +30,5 @@ Por default, o ambiente padrão a ser usado é Ubuntu, mas este pode ser especif
 Isso é o suficiente para que Travis-CI faça a compilação e execução do fonte 'main.c'; quando este se encontra na página principal. 
 
 Para fazer isso, travis clona o repositório em uma máquina virtual e executa os comandos. Assim que a execução termina a máquina virtual utilizada volta ao seu estado anterior.
+
+**Importante:** Não é desejável que qualquer alteração no repositório ative uma build no Travis-CI. Dessa forma, quando não se deseja que a alteração ative a build, adicione [ci skip] ou [skip ci] na mensagem do commit para que esse não seja levado em conta.
