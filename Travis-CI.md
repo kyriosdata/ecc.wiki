@@ -1,8 +1,8 @@
 # Uso de Travis-CI
-Para fazer uso da ferramenta Travis-CI basta apenas possuir um repositório no GitHub, seja ele público ou privado. De forma mais específica, é preciso ter pelo menos a conta no GitHub, código em um repositório escolhido e que a build desse código esteja funcionando.
+Para fazer uso da ferramenta Travis-CI basta possuir um repositório no GitHub, seja ele público ou privado. De forma mais específica, é preciso ter pelo menos uma conta no GitHub, código em um repositório escolhido e uma build desse código que esteja funcionando.
 
 ## Repositórios privados vs. Repositórios Públicos
-Travis-CI pode ser usado tanto para repositórios privados do GitHub quanto para os públicos. Existem algumas funcionalidades que estão disponíveis apenas aos repositórios privados e o domínio onde as cofigurações e builds serão mostradas também é diferente.
+Travis-CI pode ser usado tanto para repositórios privados do GitHub quanto para os públicos. Existem algumas funcionalidades que estão disponíveis apenas aos repositórios privados e o domínio onde as configurações e builds serão mostradas também é diferente.
 
 Para repositórios públicos se usa: [Travis-CI org](https://travis-ci.org/auth)
 
