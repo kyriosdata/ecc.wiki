@@ -11,13 +11,21 @@ SonarCloud trabalha diretamente com repositórios do GitHub e possui uma políti
 1. Antes de mais nada, é preciso criar um token de autentificação de usuário para a conta em SonarCloud. Isso pode ser feito na página de [login](https://sonarcloud.io/account/security) do SonarCloud.
 2. Depois do token ter sido gerado, devemos criptografá-lo. Isso pode ser feito nas configurações do projeto em [Travis-CI](https://travis-ci.org) clicando em 'more options' depois em settings e em seguida preencher o campo 'Environment Variables' com o novo token da seguinte forma:
 ![](https://i.imgur.com/Eg4FKhA.png)
-3. Encontre a organização em SonarCloud.io na qual se deseja adicionar o projeto e obtenha a chave dela. Por exemplo:
-![](https://i.imgur.com/OOEsA5D.png)
+3. Crie uma nova organização na homepage de [SonarCloud](https://sonarcloud.io/projects)
+![](https://i.imgur.com/3GvfutD.png)
+
+Basta preencher na tela que se abre o nome da nova organização. Todos os outros campos são opcionais. A chave, quando não
+informada, é criada automaticamente pelo SonarCloud.
+
+![](https://i.imgur.com/uylb2hX.png)
+
+4. Uma lista das organizações criadas aparece em [SonarCloud](https://sonarcloud.io/account/organizations). Encontre a organização na qual se deseja adicionar o projeto e obtenha a chave dela. Por exemplo:
+![](https://i.imgur.com/Q6COCRe.png)
 
 A chave é a parte destacada em amarelo
 
-4. Crie um arquivo sonar-project.properties para o repositório. O arquivo deve ser colocado na raiz do repositório, para que a ferramenta o encontre. O modelo desse arquivo pode ser encontrado na [documentação](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner) do SonarCloud.
-5. Adicione o seguinte ao arquivo .travis.yml
+5. Crie um arquivo sonar-project.properties para o repositório. O arquivo deve ser colocado na raiz do repositório, para que a ferramenta o encontre. O modelo desse arquivo pode ser encontrado na [documentação](https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner) do SonarCloud.
+6. Adicione o seguinte ao arquivo .travis.yml
 
 Em addons:
 
