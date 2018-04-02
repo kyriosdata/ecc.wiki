@@ -1,5 +1,5 @@
 # Descrição
-SonarCloud é um serviço na nuvem oferecido por SonarSource e baseado no SonarQube. SonarQube é uma ferramenta de inspeção de qualidade de software. Essa ferramenta é open-source e amplamente usada.
+SonarCloud é um serviço na nuvem oferecido por SonarSource e baseado no SonarQube. SonarQube é uma ferramenta de inspeção de qualidade de software open-source e amplamente usada.
 
 ## Uso de SonarCloud
 Para fazer uso dessa ferramenta são necessárias duas coisas: um arquivo sonar-project.properties e um addon no script .travis.yml que ative o uso da ferramenta. Pelo uso da ferramenta Travis-CI, incluem-se aos requisitos de uso do SonarCloud os requisitos de Travis-CI.
